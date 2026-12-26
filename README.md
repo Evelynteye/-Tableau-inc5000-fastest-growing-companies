@@ -1,6 +1,6 @@
 # Inc. 5000 Fastest-Growing Companies | Tableau Dashboard
 
-![Tableau Dashboard](dashboard.png)
+![Tableau Dashboard](image.png)
 [View Live on Tableau Public](https://public.tableau.com/app/profile/evelyn.teye/viz/Inc-5000-Fastest-Growing-Companies/Dashboard)
 
 ## Business Problem
